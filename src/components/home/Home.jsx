@@ -95,42 +95,6 @@ const Home = () => {
         </div>
       </section>
 
-      <section className="section coverage-section" id="service-area">
-        <div className="container">
-          <div className="section-heading">
-            <p className="eyebrow">Local service</p>
-            <h2>Serving Thanniyam and nearby areas.</h2>
-            <p>
-              Arrange a professional chauffeur in Thanniyam, Chazhoor,
-              Pazhuvil, Peringottukkara and Kizhuppillikkara.
-            </p>
-          </div>
-
-          <div className="coverage-grid">
-            <div className="coverage-map">
-              <iframe
-                title="Map of the RELIDRIVE service area around Thanniyam, Kerala"
-                src="https://maps.google.com/maps?q=10.4097464,76.1261969&z=13&output=embed"
-                loading="lazy"
-                referrerPolicy="no-referrer-when-downgrade"
-                allowFullScreen
-              />
-            </div>
-            <div className="coverage-details">
-              <h3>Areas we cover</h3>
-              <p>Select a place to view it on the map.</p>
-              <ul className="coverage-list">
-                <li><a href="https://www.google.com/maps/search/?api=1&query=Thanniyam%2C+Kerala" target="_blank" rel="noreferrer"><span className="coverage-pin" aria-hidden="true" />Thanniyam</a></li>
-                <li><a href="https://www.google.com/maps/search/?api=1&query=Chazhoor%2C+Kerala" target="_blank" rel="noreferrer"><span className="coverage-pin" aria-hidden="true" />Chazhoor</a></li>
-                <li><a href="https://www.google.com/maps/search/?api=1&query=Pazhuvil%2C+Kerala" target="_blank" rel="noreferrer"><span className="coverage-pin" aria-hidden="true" />Pazhuvil</a></li>
-                <li><a href="https://www.google.com/maps/search/?api=1&query=Peringottukkara%2C+Kerala" target="_blank" rel="noreferrer"><span className="coverage-pin" aria-hidden="true" />Peringottukkara</a></li>
-                <li><a href="https://www.google.com/maps/search/?api=1&query=Kizhuppillikkara%2C+Kerala" target="_blank" rel="noreferrer"><span className="coverage-pin" aria-hidden="true" />Kizhuppillikkara</a></li>
-              </ul>
-            </div>
-          </div>
-        </div>
-      </section>
-
       <section className="cta-section" id="get-started">
         <div className="container">
           <p className="eyebrow">Your journey, thoughtfully driven</p>

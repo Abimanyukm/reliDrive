@@ -33,7 +33,6 @@ const Navbar = () => {
           <NavLink to="/" end onClick={closeMenu}>Home</NavLink>
           <a href="#our-chauffeurs" onClick={closeMenu}>Our chauffeurs</a>
           <a href="#why-relidrive" onClick={closeMenu}>Why RELIDRIVE</a>
-          <a href="#service-area" onClick={closeMenu}>Service area</a>
           <a className="nav-cta" href="tel:9188799848" onClick={closeMenu}>Call 9188799848</a>
         </div>
       </nav>
